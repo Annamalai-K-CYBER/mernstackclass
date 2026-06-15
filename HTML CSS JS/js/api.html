@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <h1 id="data"></h1>
+    <button id="btn">click me</button>
+    <script>
+        const btn=document.getElementById("btn");
+        btn.addEventListener("click",async ()=>{
+            try{
+                const res= await fetch("https://dummyjson.com/todos");
+                const data=await res.json();
+                console.table(data.todos);
+            }catch(errdata){
+                console.log(errdata);
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            // fetch("https://dummyjson.com/todos")
+            // .then(res=>res.json())
+            // .then(data=>{
+            //     console.error("this is a error");
+            // })
+        });
+    </script>
+</body>
+</html>

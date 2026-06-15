@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <h1 id="a1" class="a2 text-[20px] text-pink-500 font-bold id="a2">JavaScript</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, voluptate.</p>
+    <input type="password" id="num" class="bg-slate-300"/>
+    <button id="but"  class="bg-red-500 p-3 text-blue-700 rounded">Click Me</button>
+    <!-- <button id="but1"  class="bg-red-500 p-3 text-blue-700 rounded">Click Me</button> -->
+    <div id="h2" class="bg-red-300">
+
+        
+    </div>
+    <script>
+        // function async myFunction(){
+        //     document.getElementById("h2").innerHTML="<h1>Welcome to JavaScript</h1>";
+        //     document.getElementById("h2").style.color="green"; 
+        // }
+        const but=document.getElementById("but");
+            but.addEventListener("click",()=>{
+                const num=document.getElementById("num");
+                const h2=document.getElementById("h2");
+                const ele=document.createElement("h1");
+                ele.textContent=num.value;
+                // localStorage.setItem("password",num.value);
+                // alert(localStorage.getItem("password"));
+                // localStorage.removeItem("password")
+
+                const obj={
+                    name:"John",
+                    age:30,
+                    city:"New York"
+                }
+
+                // localStorage.setItem("test",obj);
+
+                localStorage.setItem("test",JSON.stringify(obj));
+                // // localStorage.clear();
+                console.log(JSON.parse(localStorage.getItem("test")));
+                h2.appendChild(ele);
+
+
+
+
+                // // document.body.appendChild(ele);
+                 
+                // document.getElementById("a1").classList.toggle("text-pink-500");  
+            });
+        // const but1=document.getElementById("but1");
+        //     but1.addEventListener("click",()=>{
+        //         document.getElementById("a1").classList.add("text-pink-500"); 
+                
+        //     });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        // let k=prompt("AGE :");20
+        // if(k>=18){
+        //     // alert("Eligible to vote");
+        //     document.getElementById("h2").innerHTML="<h1>Eligible to vote</h1>";
+        //     document.getElementById("h2").textContent="Eligible to vote";
+        //     document.getElementById("h2").innerText="Eligible to vote";
+        //     document.getElementById("h2").style.color="green"; 
+        // }else{
+        //     // alert("better luck next time");
+        //     document.getElementById("h2").textContent="Not Eligible to vote"; 
+        //     document.getElementById("h2").style.color="red"; 
+        //     document.getElementById("h2").style.fontSize="50px";
+        // }
+    </script>
+</body>
+</html>
